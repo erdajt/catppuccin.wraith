@@ -17,7 +17,7 @@ the configuration wraith starts with has this line. add it to the list in your o
 { "erdajt/catppuccin.wraith" }
 ```
 
-`/theme catppuccin-mocha` uses it. every theme is one file in `colors`, and wraith reads only the one in use.
+`/theme catppuccin-mocha` uses it. every theme is one file in `colors`, and a start reads only the one in use.
 
 ## colors
 
